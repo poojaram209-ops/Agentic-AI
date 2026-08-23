@@ -9,8 +9,8 @@ Built in [n8n](https://n8n.io) using the Google Gemini API, with two core agent 
 
 | Workflow | Pattern | Best for |
 |---|---|---|
-| [JD-Driven Candidate Evaluator](./workflows/jd-candidate-evaluator.md) | Serial | Multi-step processes where order matters and each step depends on the last |
-| [Product Review Analyzer](./workflows/product-review-analyzer.md) | Parallel | Independent analyses that don't need each other's results — run faster in parallel |
+| [JD-Driven Candidate Evaluator] | Serial | Multi-step processes where order matters and each step depends on the last |
+| [Product Review Analyzer] | Parallel | Independent analyses that don't need each other's results — run faster in parallel |
 
 ## Core Skills Demonstrated
 
